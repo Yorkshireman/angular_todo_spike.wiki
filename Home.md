@@ -31,7 +31,17 @@ Even better is that with Angular you can include that template just by including
 
 And that works exactly the same. Pretty neat!  
 
-If you want, you can add a restrict option into the directive with an "E" that tells Angular to only let it be used as an element i.e. `<hello-world></hello-world>` and not as an attribute i.e. `<div hello-world></div>` (the latter would not work, but the former would).
+If you want, you can add a restrict option into the directive with an "E" that tells Angular to only let it be used as an element i.e. `<hello-world></hello-world>` and not as an attribute i.e. `<div hello-world></div>` (the latter would not work, but the former would), as so:
+
+```
+angular.module('todoListApp')
+.directive('helloWorld', function() {
+  return {
+    template: "This is the hello world directive",
+    restrict: "E"
+  };
+});
+``` 
 
 
 
