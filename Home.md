@@ -23,3 +23,6 @@ angular.module('todoListApp')
 ```  
 Then provided this directive in the html as `<hello-world></hello-world>`. The camel-case of the directive's name is necessary to be lowercase hyphenated in the html because Angular chose this to adhere to conventions.
 
+The result of this is that the template "This is... etc" is injected into the directive in the html, resulting in that text being printed in the browser viewport.
+
+
