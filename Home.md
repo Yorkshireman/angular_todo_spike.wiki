@@ -26,8 +26,12 @@ Then provided this directive in the html as `<hello-world></hello-world>`. The c
 The result of this is that the template "This is... etc" is injected into the directive in the html, resulting in that text being printed in the browser viewport.
 
 Even better is that with Angular you can include that template just by including the name of the directive as an attribute of the div:  
+
 `<div hello-word></hello-world>`  
-And that works exactly the same. Pretty neat!
+
+And that works exactly the same. Pretty neat!  
+
+If you want, you can add a restrict option into the directive with an "E" that tells Angular to only let it be used as an element i.e. `<hello-world></hello-world>` and not as an attribute i.e. `<div hello-world></div>` (the latter would not work, but the former would).
 
 
 
